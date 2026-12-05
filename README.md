@@ -130,14 +130,14 @@ No external services or cloud dependencies are used.
 ### 1. Clone the repository
 ```bash
 git clone https://github.com/AliRezaKhatibi/GREEN-Pro
-cd green-pro
+cd GREEN-Pro
 ```
 ### 2. Install dependencies
 ```bash
-pip install pandas matplotlib numpy scipy
+python -m pip install pandas matplotlib numpy scipy
 ```
 ### 3. Run the application
 ```bash
-python green_app_pro.py
+python green-003.py
 ```
 
