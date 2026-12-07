@@ -1,4 +1,4 @@
-# green_app_pro.py
+# green-003.py
 # -*- coding: utf-8 -*-
 """
 GREEN (Pro) — Data Health + Cleaning + Compare + Report
@@ -24,7 +24,7 @@ Dependencies:
 
 Run:
 - Put logo.png beside this file
-- python green_app_pro.py
+- python green-003.py
 """
 
 from __future__ import annotations
