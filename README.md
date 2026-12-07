@@ -10,6 +10,8 @@ GREEN Pro is a standalone Python desktop application designed to support the ful
 
 All processing is performed locally. **No data is uploaded or sent to external services.**
 
+Local processing is not anonymization. Exported CSVs may contain original records, and HTML reports may include file names, column names, data summaries and comparison statistics. Review exported artifacts before sharing them, and store sensitive inputs and outputs in a location appropriate to your data policy.
+
 ---
 
 ## Overview
@@ -167,3 +169,7 @@ Run from a graphical desktop session; the application uses Matplotlib's TkAgg ba
 
 These are setup diagnostics, not a claim that the GUI has been tested on every supported operating system.
 
+
+## License
+
+See the repository's [LICENSE](LICENSE) for reuse and redistribution terms.
