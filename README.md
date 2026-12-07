@@ -132,12 +132,38 @@ No external services or cloud dependencies are used.
 git clone https://github.com/AliRezaKhatibi/GREEN-Pro
 cd GREEN-Pro
 ```
-### 2. Install dependencies
+### 2. Create an isolated Python environment
+
 ```bash
+python -m venv .venv
+# Windows PowerShell: .\.venv\Scripts\Activate.ps1
+# Linux/macOS: source .venv/bin/activate
 python -m pip install pandas matplotlib numpy scipy
 ```
+
+Check Tk before starting the application:
+
+```bash
+python -m tkinter
+```
+
+A small demonstration window confirms that the graphical toolkit is installed. On Debian/Ubuntu, if Tk is missing, install the distribution's `python3-tk` package for the system Python. On Windows or macOS, use a Python installation that includes Tcl/Tk. Installing Python libraries through pip does not install a missing system Tk runtime.
+
 ### 3. Run the application
 ```bash
 python green-003.py
 ```
+
+Run from a graphical desktop session; the application uses Matplotlib's TkAgg backend and is not designed for headless servers. The optional `logo.png` is resolved relative to the application script. If it is absent or unreadable, the application can continue without the logo.
+
+### Troubleshooting
+
+| Symptom | First check |
+|---|---|
+| `ModuleNotFoundError: tkinter` | Run `python -m tkinter` and install a Python/Tk distribution that supports your platform. |
+| `TclError` about a display | Start the application from a local graphical session. |
+| Missing pandas or Matplotlib | Activate the same environment used to install the dependencies. |
+| CSV cannot be opened | Confirm that the file is readable and check its encoding and delimiter. |
+
+These are setup diagnostics, not a claim that the GUI has been tested on every supported operating system.
 
